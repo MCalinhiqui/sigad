@@ -1,0 +1,6 @@
+{
+  "name": "SIGAD",
+  "description": "Sistema Integrado de Gestão de Assiduidade Docente da Faculdade de Ciências e Tecnologia da Universidade Óscar Ribas (UÓR)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
